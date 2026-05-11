@@ -1,0 +1,93 @@
+# ══════════════════════════════════════════════════════
+#  .gitignore — Klasifikasi Hama (YOLOv8 + NLP)
+# ══════════════════════════════════════════════════════
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ── Virtual Environment ──
+.venv/
+.venv-gpu/
+venv/
+env/
+ENV/
+.env
+
+# ── Dataset (JANGAN push ke GitHub — terlalu besar!) ──
+dataset/
+unified_dataset/
+*.zip
+*.tar.gz
+*.rar
+
+# ── Model weights (terlalu besar untuk GitHub, pakai Git LFS atau Google Drive) ──
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.pb
+
+# ── YOLO training runs ──
+runs/
+pest_detection/
+
+# ── NLP knowledge base (auto-generated, tidak perlu di-push) ──
+nlp_data/knowledge_base.py
+
+# ── pip cache ──
+pip-cache/
+D:/pip-cache/
+
+# ── Jupyter Notebook checkpoints ──
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Screenshot & output gambar ──
+screenshot_*.jpg
+screenshot_*.png
+*_detected.jpg
+*_detected.png
+*_nlp_result.jpg
+output_*.mp4
+
+# ── Log & cache Ultralytics ──
+*.cache
+labels.cache
+*.log
+unification_log.txt
+
+# ── OS files ──
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ── IDE ──
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Temporary files ──
+*.tmp
+*.bak
+*.swp
+*~
+
+# ── Scraper output mentah ──
+dataset/raw/
+
+# ── Windows specific ──
+$RECYCLE.BIN/
+System Volume Information/
