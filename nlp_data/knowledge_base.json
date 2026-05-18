@@ -1,0 +1,1597 @@
+[
+  {
+    "label": "cabbage_pest",
+    "nama_indonesia": "Hama Kubis (Ulat Daun Kubis)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "hama",
+    "deskripsi": "Hama Kubis (Ulat Daun Kubis) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "fruit_rot",
+    "nama_indonesia": "Busuk Buah Cabai (Antraknosa)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Busuk Buah Cabai (Antraknosa) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "fruit_borer",
+    "nama_indonesia": "Penggerek Buah (Helicoverpa)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "hama",
+    "deskripsi": "Penggerek Buah (Helicoverpa) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "healthy",
+    "nama_indonesia": "Tanaman Sehat",
+    "jenis": "sehat",
+    "deskripsi": "Tanaman dalam kondisi sehat dan prima.",
+    "ciri_ciri": [
+      "Daun hijau segar",
+      "Tidak ada bercak",
+      "Pertumbuhan normal"
+    ],
+    "saran": "Lakukan pemantauan rutin, jaga sanitasi, dan pemupukan berimbang.",
+    "penanganan": {
+      "preventif": [
+        "Pemupukan rutin",
+        "Penyiraman teratur"
+      ],
+      "organik": [],
+      "kimia": [],
+      "darurat": "tidak diperlukan"
+    },
+    "tingkat_bahaya": "aman",
+    "tanaman_inang": []
+  },
+  {
+    "label": "melon_thrips",
+    "nama_indonesia": "Thrips pada Melon",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "hama",
+    "deskripsi": "Thrips pada Melon merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "kutu_daun",
+    "nama_indonesia": "Kutu Daun (Aphids)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "hama",
+    "deskripsi": "Kutu Daun (Aphids) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "kutu_kebul",
+    "nama_indonesia": "Kutu Kebul (Bemisia tabaci)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "hama",
+    "deskripsi": "Kutu Kebul (Bemisia tabaci) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "thrips",
+    "nama_indonesia": "Thrips (Thrips parvispinus)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "hama",
+    "deskripsi": "Thrips (Thrips parvispinus) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "ulat",
+    "nama_indonesia": "Ulat (Larva Lepidoptera)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "hama",
+    "deskripsi": "Ulat (Larva Lepidoptera) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "brown_spot",
+    "nama_indonesia": "Bercak Coklat Padi (Helminthosporium)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Bercak Coklat Padi (Helminthosporium) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "botrytis_leaf_blight",
+    "nama_indonesia": "Hawar Daun Botrytis (Bawang)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Hawar Daun Botrytis (Bawang) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "downy_mildew",
+    "nama_indonesia": "Embun Bulu (Downy Mildew)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Embun Bulu (Downy Mildew) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "purple_blotch",
+    "nama_indonesia": "Bercak Ungu Bawang (Alternaria)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Bercak Ungu Bawang (Alternaria) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "rust",
+    "nama_indonesia": "Karat Daun (Puccinia)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Karat Daun (Puccinia) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "stemphylium_leaf_blight",
+    "nama_indonesia": "Hawar Daun Stemphylium (Bawang)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Hawar Daun Stemphylium (Bawang) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "xanthomonas_leaf_blight",
+    "nama_indonesia": "Hawar Daun Xanthomonas",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Hawar Daun Xanthomonas merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "antraknosa",
+    "nama_indonesia": "Antraknosa / Patek (Cabai)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Antraknosa / Patek (Cabai) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "bercak_daun",
+    "nama_indonesia": "Bercak Daun",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Bercak Daun merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "busuk",
+    "nama_indonesia": "Busuk (Phytophthora)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Busuk (Phytophthora) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "cabai_sehat",
+    "nama_indonesia": "Cabai Sehat",
+    "jenis": "sehat",
+    "deskripsi": "Tanaman dalam kondisi sehat dan prima.",
+    "ciri_ciri": [
+      "Daun hijau segar",
+      "Tidak ada bercak",
+      "Pertumbuhan normal"
+    ],
+    "saran": "Lakukan pemantauan rutin, jaga sanitasi, dan pemupukan berimbang.",
+    "penanganan": {
+      "preventif": [
+        "Pemupukan rutin",
+        "Penyiraman teratur"
+      ],
+      "organik": [],
+      "kimia": [],
+      "darurat": "tidak diperlukan"
+    },
+    "tingkat_bahaya": "aman",
+    "tanaman_inang": []
+  },
+  {
+    "label": "daun_keriting",
+    "nama_indonesia": "Daun Keriting (Virus/Thrips)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Daun Keriting (Virus/Thrips) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "daun_keroak",
+    "nama_indonesia": "Daun Keroak (Kerusakan Mekanis)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Daun Keroak (Kerusakan Mekanis) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "daun_kuning",
+    "nama_indonesia": "Daun Kuning (Klorosis)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Daun Kuning (Klorosis) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "daun_sehat",
+    "nama_indonesia": "Daun Sehat",
+    "jenis": "sehat",
+    "deskripsi": "Tanaman dalam kondisi sehat dan prima.",
+    "ciri_ciri": [
+      "Daun hijau segar",
+      "Tidak ada bercak",
+      "Pertumbuhan normal"
+    ],
+    "saran": "Lakukan pemantauan rutin, jaga sanitasi, dan pemupukan berimbang.",
+    "penanganan": {
+      "preventif": [
+        "Pemupukan rutin",
+        "Penyiraman teratur"
+      ],
+      "organik": [],
+      "kimia": [],
+      "darurat": "tidak diperlukan"
+    },
+    "tingkat_bahaya": "aman",
+    "tanaman_inang": []
+  },
+  {
+    "label": "bacterial_blight",
+    "nama_indonesia": "Hawar Daun Bakteri Padi (Xanthomonas)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Hawar Daun Bakteri Padi (Xanthomonas) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "rice_blast",
+    "nama_indonesia": "Blas Padi (Pyricularia oryzae)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Blas Padi (Pyricularia oryzae) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "bercak_coklat",
+    "nama_indonesia": "Bercak Coklat",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Bercak Coklat merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "blast",
+    "nama_indonesia": "Blas Padi",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Blas Padi merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "busuk_daun",
+    "nama_indonesia": "Busuk Daun",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Busuk Daun merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "hawar_daun_bakteri",
+    "nama_indonesia": "Hawar Daun Bakteri",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Hawar Daun Bakteri merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "keriting_daun",
+    "nama_indonesia": "Keriting Daun",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Keriting Daun merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "layu_fusarium",
+    "nama_indonesia": "Layu Fusarium (Fusarium oxysporum)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Layu Fusarium (Fusarium oxysporum) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "padi_sehat",
+    "nama_indonesia": "Padi Sehat",
+    "jenis": "sehat",
+    "deskripsi": "Tanaman dalam kondisi sehat dan prima.",
+    "ciri_ciri": [
+      "Daun hijau segar",
+      "Tidak ada bercak",
+      "Pertumbuhan normal"
+    ],
+    "saran": "Lakukan pemantauan rutin, jaga sanitasi, dan pemupukan berimbang.",
+    "penanganan": {
+      "preventif": [
+        "Pemupukan rutin",
+        "Penyiraman teratur"
+      ],
+      "organik": [],
+      "kimia": [],
+      "darurat": "tidak diperlukan"
+    },
+    "tingkat_bahaya": "aman",
+    "tanaman_inang": []
+  },
+  {
+    "label": "tomat_sehat",
+    "nama_indonesia": "Tomat Sehat",
+    "jenis": "sehat",
+    "deskripsi": "Tanaman dalam kondisi sehat dan prima.",
+    "ciri_ciri": [
+      "Daun hijau segar",
+      "Tidak ada bercak",
+      "Pertumbuhan normal"
+    ],
+    "saran": "Lakukan pemantauan rutin, jaga sanitasi, dan pemupukan berimbang.",
+    "penanganan": {
+      "preventif": [
+        "Pemupukan rutin",
+        "Penyiraman teratur"
+      ],
+      "organik": [],
+      "kimia": [],
+      "darurat": "tidak diperlukan"
+    },
+    "tingkat_bahaya": "aman",
+    "tanaman_inang": []
+  },
+  {
+    "label": "tungro",
+    "nama_indonesia": "Tungro Padi (Virus Tungro)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Tungro Padi (Virus Tungro) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "virus_kuning",
+    "nama_indonesia": "Virus Kuning Cabai (Geminivirus)",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "penyakit",
+    "deskripsi": "Virus Kuning Cabai (Geminivirus) merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "0",
+    "nama_indonesia": "Hama IP102 Kelas 0",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "hama",
+    "deskripsi": "Hama IP102 Kelas 0 merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "2",
+    "nama_indonesia": "Hama IP102 Kelas 2",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "hama",
+    "deskripsi": "Hama IP102 Kelas 2 merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "3",
+    "nama_indonesia": "Hama IP102 Kelas 3",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "hama",
+    "deskripsi": "Hama IP102 Kelas 3 merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "4",
+    "nama_indonesia": "Hama IP102 Kelas 4",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "hama",
+    "deskripsi": "Hama IP102 Kelas 4 merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "5",
+    "nama_indonesia": "Hama IP102 Kelas 5",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "hama",
+    "deskripsi": "Hama IP102 Kelas 5 merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  },
+  {
+    "label": "test",
+    "nama_indonesia": "Test",
+    "nama_ilmiah": "Belum diidentifikasi",
+    "jenis": "lainnya",
+    "deskripsi": "Test merupakan salah satu organisme pengganggu tanaman.",
+    "gejala": {
+      "awal": "Perubahan warna daun",
+      "lanjut": "Kerusakan meluas",
+      "parah": "Gagal panen"
+    },
+    "ciri_visual": [
+      "Bercak pada daun",
+      "Perubahan warna",
+      "Kerusakan jaringan"
+    ],
+    "tanaman_inang": [
+      "Berbagai tanaman pertanian"
+    ],
+    "kondisi_pemicu": "Kelembaban tinggi dan suhu hangat",
+    "tingkat_bahaya": "sedang",
+    "potensi_kerugian": "Dapat menurunkan hasil panen 20-50%",
+    "penanganan": {
+      "preventif": [
+        "Sanitasi kebun",
+        "Pergiliran tanaman",
+        "Penggunaan varietas tahan"
+      ],
+      "organik": [
+        "Pestisida nabati",
+        "Agens hayati"
+      ],
+      "kimia": [
+        "Pestisida sesuai anjuran dinas pertanian setempat"
+      ],
+      "darurat": "Hubungi penyuluh pertanian setempat"
+    },
+    "waktu_kritis": "Fase vegetatif hingga generatif",
+    "sumber_referensi": "Kementerian Pertanian RI"
+  }
+]
